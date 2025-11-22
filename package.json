@@ -1,0 +1,36 @@
+{
+    "name": "rpi-xmas-tree",
+    "version": "1.0.0",
+    "description": "Draw a Christmas tree to the Linux framebuffer (Raspberry Pi) with blinking lights, gifts and star.",
+    "author": "berni",
+    "license": "MIT",
+    "type": "module",
+    "main": "index.js",
+    "engines": {
+        "node": ">=18"
+    },
+    "scripts": {
+        "start": "node index.js",
+        "dev": "node --enable-source-maps index.js",
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "lint": "eslint ."
+    },
+    "keywords": [
+        "raspberry-pi",
+        "framebuffer",
+        "christmas",
+        "lights"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/your/repo.git"
+    },
+    "dependencies": {
+        "mmap-io": "^1.1.7"
+    },
+    "devDependencies": {
+        "@eslint/js": "^9.39.1",
+        "eslint": "^9.39.1",
+        "globals": "^16.5.0"
+    }
+}
